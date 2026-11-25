@@ -2,10 +2,7 @@
 
 load("C:/Users/Edward/Dropbox/MPI/Eidolon/Data/Count/count_ratio.RData")
 
-install.packages("pacman")
-library(pacman)
-
-p_load(tidyverse, lubridate, ggplot2)
+library(lubridate)   # year(), ymd(); install once with install.packages("lubridate")
 
 summary(batdf)
 
